@@ -7,8 +7,9 @@ typedef enum {
 } Mode_t;
 
 typedef struct{
-    const char* name; 
-    Mode_t      type;
+    const char *name;
+    Mode_t type;
+    int (*run)(void);
 } ModeDescription_t;
 
 #endif /* SETTINGS_H */

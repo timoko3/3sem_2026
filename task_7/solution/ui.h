@@ -3,6 +3,6 @@
 
 #include "settings.h"
 
-int flagsHandle(int argc, char *argv[], Mode_t *mode);
+const ModeDescription_t *flagsHandle(int argc, char *argv[]);
 
 #endif /* UI_H */
